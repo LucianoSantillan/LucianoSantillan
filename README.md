@@ -20,8 +20,8 @@ Spec-Driven Development and TDD. I write the specs and tests first, AI coding ag
 
 #### Stack
 
-**Frontend:** React · Next.js (App Router) · TypeScript · JavaScript · HTML · CSS / Sass / CSS Modules · Tailwind · React Query · Redux Toolkit · i18n · React Native / Expo
-**Testing:** Jest · React Testing Library · MSW · Maestro · mutation testing
+**Frontend:** React · Next.js (App Router) · TypeScript · JavaScript · HTML · CSS / Sass / CSS Modules · Tailwind · React Query · Redux Toolkit · i18n · React Native / Expo<br>
+**Testing:** Jest · React Testing Library · MSW · Maestro · mutation testing<br>
 **Other:** Firebase · AWS · REST APIs · GitHub Actions
 
 #### Contact
